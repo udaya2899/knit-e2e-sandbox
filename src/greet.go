@@ -4,7 +4,7 @@ import "fmt"
 
 // Hello returns a greeting for name.
 func Hello(name string) string {
-	return fmt.Sprintf("Hello, %s!", name)
+	return fmt.Sprintf("Hello there, %s!", name)
 }
 
 // Shout returns an excited greeting for name.
